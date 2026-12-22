@@ -161,7 +161,7 @@ class LanraragiBridge extends BridgeBase<Settings> {
     this.info = {
       id: "porksphere.lanraragi",
       name: "LANraragi",
-      version: "0.1.0",
+      version: "0.1.1",
       contractVersion: "2.1.0",
       languages: ["multi"],
       nsfw: true,

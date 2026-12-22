@@ -220,7 +220,7 @@ class KavitaBridge extends BridgeBase<Settings> {
     this.info = {
       id: "porksphere.kavita",
       name: "Kavita",
-      version: "0.1.0",
+      version: "0.1.1",
       contractVersion: "2.1.0",
       languages: ["multi"],
       nsfw: false,

@@ -226,7 +226,7 @@ class KomgaBridge extends BridgeBase<Settings> {
     this.info = {
       id: "porksphere.komga",
       name: "Komga",
-      version: "0.1.0",
+      version: "0.1.1",
       contractVersion: "2.1.0",
       languages: ["multi"],
       nsfw: false,

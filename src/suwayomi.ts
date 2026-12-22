@@ -170,7 +170,7 @@ class SuwayomiBridge extends BridgeBase<Settings> {
     this.info = {
       id: "porksphere.suwayomi",
       name: "Suwayomi",
-      version: "0.1.0",
+      version: "0.1.1",
       contractVersion: "2.1.0",
       languages: ["multi"],
       nsfw: false,
