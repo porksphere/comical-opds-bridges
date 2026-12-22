@@ -15,6 +15,7 @@ on:
     paths:
       - 'src/**'
       - 'build.ts'
+      - 'notices.ts'
       - 'publish.ts'
       - 'package.json'
   workflow_dispatch: {}
@@ -95,8 +96,8 @@ jobs:
           # so once the artifacts stopped being committed from a local machine, a rebuild produced
           # them fresh-and-untracked, the guard called that "unchanged", and CI published nothing —
           # index.json 404'd for every client. `--cached` counts a new file as a change.
-          git add -A -- index.json bridges
-          if git diff --cached --quiet -I '"updated":' -- index.json bridges; then
+          git add -A -- index.json bridges THIRD_PARTY_NOTICES.md
+          if git diff --cached --quiet -I '"updated":' -- index.json bridges THIRD_PARTY_NOTICES.md; then
             echo "Registry unchanged (timestamp-only) — nothing to publish."
             exit 0
           fi

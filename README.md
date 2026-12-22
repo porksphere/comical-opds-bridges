@@ -106,3 +106,12 @@ It holds only what is genuinely shared; each server's API client lives with its 
 Pushing a change under `src/` to `main` rebuilds and republishes the signed registry from CI, with
 Bun pinned in `.github/workflows/publish.yml`. Never publish a local build: a different Bun emits
 different bytes, and every bundle's hash changes.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). The published bundles include other people's packages; their notices
+are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and in each bundle's opening comment.
+
+These bridges are Comical's own. Komga, Kavita, Suwayomi and LANraragi are separate projects that
+Comical is not affiliated with or endorsed by; a bridge is named for the server it connects to. A
+bridge connects only to the server address you give it.
